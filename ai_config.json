@@ -1,0 +1,25 @@
+{
+  "active_agent": "openai",
+  "agents": {
+    "mock": {
+      "type": "mock",
+      "name": "Mock AI Agent",
+      "enabled": false,
+      "model": "mock-v1"
+    },
+    "openai": {
+      "type": "openai",
+      "name": "OpenAI GPT Agent",
+      "enabled": true,
+      "model": "gpt-3.5-turbo",
+      "api_key": ""
+    },
+    "anthropic": {
+      "type": "anthropic",
+      "name": "Anthropic Claude Agent",
+      "enabled": false,
+      "model": "claude-3-sonnet",
+      "api_key": ""
+    }
+  }
+}
